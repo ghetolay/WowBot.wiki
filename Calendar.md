@@ -53,13 +53,9 @@ It's a number chain wih no separator and it can be :
 
 Year will be guessed based on month.  
 
-`_roster_` *optional*: roster name or `default` to set roster linked to the event.
+`_roster_` *optional*: roster name or `default` to set roster linked to the event.  
 `_iconUrl_`  *optional*: icon url to display or a number between 0 and 4 for predefined ones :
- - ## 0 ![spell_holy_championsbond](https://wow.zamimg.com/images/wow/icons/large/spell_holy_championsbond.jpg)
- - ## 1 ![achievement_pvp_legion08](https://wow.zamimg.com/images/wow/icons/large/achievement_pvp_legion08.jpg)
- - ## 2 ![achievement_bg_tophealer_eos](https://wow.zamimg.com/images/wow/icons/large/achievement_bg_tophealer_eos.jpg)
- - ## 3 ![spell_holy_borrowedtime](https://wow.zamimg.com/images/wow/icons/large/spell_holy_borrowedtime.jpg)
- - ## 4 ![inv_letter_20](https://wow.zamimg.com/images/wow/icons/large/inv_letter_20.jpg)
+  ## 0 ![spell_holy_championsbond](https://wow.zamimg.com/images/wow/icons/large/spell_holy_championsbond.jpg) 1 ![achievement_pvp_legion08](https://wow.zamimg.com/images/wow/icons/large/achievement_pvp_legion08.jpg) 2 ![achievement_bg_tophealer_eos](https://wow.zamimg.com/images/wow/icons/large/achievement_bg_tophealer_eos.jpg) 3 ![spell_holy_borrowedtime](https://wow.zamimg.com/images/wow/icons/large/spell_holy_borrowedtime.jpg) 4 ![inv_letter_20](https://wow.zamimg.com/images/wow/icons/large/inv_letter_20.jpg)
   
 `_description_` *optional*: set the event description  
 Can use markdown format.  
