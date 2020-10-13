@@ -1,4 +1,4 @@
-[Presentation](Home.md)
+[Presentation](Home)
 ## Documentation
-- [Roster](Roster.md)  
-- [Calendar](Calendar.md)
+- [Roster](Roster)  
+- [Calendar](Calendar)
