@@ -5,10 +5,12 @@ __There is no public version of this bot yet.__ To see how to setup your own bot
 
 #Features
 ## Roster
+![Wipe Club Roster](images/roster_message.png)
 All players main and off specs ordered by roles and main/off spec.
 This feature is needed by Calendar. 
 
 ## Calendar
+![Calendar event](images/calendar_event.png)
 Allow you to created events and have players sign up to it.
 
 The main advantages of using this bot calendar versus the one provided in-game by blizzard are : 
