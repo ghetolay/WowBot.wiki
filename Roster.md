@@ -19,9 +19,8 @@ __Being part of roster is mandatory for other features like calendar.__
 ```
 | Param | required | description |
 |-------|----------|-------------|
-|`_title_`|**required**|name of the roster. You can set a title with spaces by surrounding it with `""`. ex: `"My fancy name"`|
-|`_default_`|*optional*|the literal string `default` to set this roster as default.
-Setting a roster as default will silently discard any roster already set by default without any warning nor error.|
+|`_title_`|**required**|Name of the roster. You can set a title with spaces by surrounding it with `""`. ex: `"My fancy name"`|
+|`_default_`|*optional*|The literal string `default` to set this roster as default. Setting a roster as default will silently discard any roster already set by default without any warning nor error.|
 
 ### management
 TODO commands:
