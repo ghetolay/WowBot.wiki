@@ -13,17 +13,9 @@ All metadata use the same formatting :
 So for a metadata to be valid it must be **bold** and only **bold**. 
 
 Metadatas : 
-- `Setup` required lineup setup for this event in the form of nbTank-nbHeal-Nbdps. 
-`2-4-14` meaning this events requires 2 tanks, 4 healers and 14 dps.
+- `Setup` required lineup setup for this event in the form of nbTank-nbHeal-NbDPS. ex: `2-4-14` meaning this events requires 2 tanks, 4 healers and 14 dps.
 - `Present` number of player attending the event.
 - `Missing` number of player missing to reach setup requirement.
-
-### Player list
-Present player will be listed under their respective role.
-Display format is as follow: 
-`specIcon PlayerMention extraStateIcon`.
-
-You can find absent and benched player at the bottom.
 
 ## Users
 Be aware that reactions on this message are used as buttons. 
@@ -35,7 +27,7 @@ Set you status by using the according button :
  - ⏲ Late
  - 🛋 Benchable,  meaning you can be there but not in a gread mood to raid.
  
-A way for you to set your desired spec will be added soon.
+*A way for you to set your desired spec will be added soon.*
 
 ## Admins
 
@@ -44,22 +36,12 @@ A roster message must have been created for you to be able to create calendar ev
 
 `!event _datetime_ _roster_? _iconUrl_? _description_?`
 
-`_datetime_` **required**: date and time of the event.  
-It's a number chain wih no separator and it can be :
-- 2 numbers to set a day on the current month day, time will be default (20h45). ex: `01`, `15`.
-- 4 numbers to set day and month of the event, time will be default (20h45). ex: `0112` for December 1 at 20h45.
-- 6 numbers to set day, month and hour, minute will be set to 0. ex: `140920` for September 14 at 20h00.
-- 8 numbers to set day, month, hour and minute. ex: `25032102` for March 25 at 21h02.
-
-Year will be guessed based on month.  
-
-`_roster_` *optional*: roster name or `default` to set roster linked to the event.  
-`_iconUrl_`  *optional*: icon url to display or a number between 0 and 4 for predefined ones :
-  ## 0 ![spell_holy_championsbond](https://wow.zamimg.com/images/wow/icons/large/spell_holy_championsbond.jpg) 1 ![achievement_pvp_legion08](https://wow.zamimg.com/images/wow/icons/large/achievement_pvp_legion08.jpg) 2 ![achievement_bg_tophealer_eos](https://wow.zamimg.com/images/wow/icons/large/achievement_bg_tophealer_eos.jpg) 3 ![spell_holy_borrowedtime](https://wow.zamimg.com/images/wow/icons/large/spell_holy_borrowedtime.jpg) 4 ![inv_letter_20](https://wow.zamimg.com/images/wow/icons/large/inv_letter_20.jpg)
-  
-`_description_` *optional*: set the event description  
-Can use markdown format.  
-Must be surrounded by `""` if it contains space.
+| parameter | required | description |
+|-----------|----------|-------------|
+|`_datetime_`|**required**|Date and time of the event. <ul>It's a number chain wih no separator and it can be :<ul><li>2 numbers to set a day on the current month day, time will be default (20h45).<br>ex: `01`, `15`.</li><li>4 numbers to set day and month of the event, time will be default (20h45).<br>ex: `0112` for December 1 at 20h45.</li><li>6 numbers to set day, month and hour, minute will be set to 0.<br>ex: `140920` for September 14 at 20h00.</li><li>8 numbers to set day, month, hour and minute.<br>ex: `25032102` for March 25 at 21h02.</li></ul>Year will be guessed based on month.|
+|`_roster_`|*optional*|Roster name or `default` to set roster linked to the event.  
+|`_iconUrl_`|*optional*|Icon url to display or a number between 0 and 4 for predefined ones :<br><h2>0&nbsp;![spell_holy_championsbond](https://wow.zamimg.com/images/wow/icons/large/spell_holy_championsbond.jpg) 1&nbsp;![achievement_pvp_legion08](https://wow.zamimg.com/images/wow/icons/large/achievement_pvp_legion08.jpg) 2&nbsp;![achievement_bg_tophealer_eos](https://wow.zamimg.com/images/wow/icons/large/achievement_bg_tophealer_eos.jpg) 3&nbsp;![spell_holy_borrowedtime](https://wow.zamimg.com/images/wow/icons/large/spell_holy_borrowedtime.jpg) 4&nbsp;![inv_letter_20](https://wow.zamimg.com/images/wow/icons/large/inv_letter_20.jpg)</h2>|
+|`_description_`|*optional*|set the event description.<br>Can use markdown format.<br>Must be surrounded by `""` if it contains space.|
 
 ### Edit
 In order to edit an event click the 🛠️ button, you must have send message privilege on the channel.
