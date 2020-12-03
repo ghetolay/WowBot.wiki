@@ -72,3 +72,6 @@ set hour and minutes of the event'
 
 `desc new description`  
 Set the new description. Can use Markdown to format text but multiline is not supported yet.
+
+`validate`
+Validate the event, preventing any user to sign-in or off it. The lineup must respect the setup set for the event.
