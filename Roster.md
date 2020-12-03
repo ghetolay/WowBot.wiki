@@ -6,8 +6,8 @@ To set your main spec you just need to react to the according emoji.
 You can then set as many off spec as you want by reacting to other emojis.
 To remove a spec you react again(remove reaction) on the emoji. If you remove your main spec the first off spec set will be turned to main.
 
-*How to change main spec ?*  
-At this moment I didn't find a convenient way to set a spec as main. You'll have to deselect it and reselect it.
+### Changing main spec
+To change your main spec you have to first react to 🥇 and react to your main spec. It can be a new or an already selected spec.
 
 __Being part of roster is mandatory for other features like calendar.__
 
