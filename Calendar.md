@@ -74,5 +74,5 @@ set hour and minutes of the event'
 `desc new description`  
 Set the new description. Can use Markdown to format text but multiline is not supported yet.
 
-`validate`
-Validate the event, preventing any user to sign-in or off it. The lineup must respect the setup set for the event.
+`status _status_`
+Change the event status. `_status_` must be one of `open`, `closed`, 'validated` or `error`.
