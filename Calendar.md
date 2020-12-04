@@ -75,4 +75,4 @@ set hour and minutes of the event'
 Set the new description. Can use Markdown to format text but multiline is not supported yet.
 
 `status _status_`
-Change the event status. `_status_` must be one of `open`, `closed`, 'validated` or `error`.
+Change the event status. `_status_` must be one of `open`, `closed`, `validated` or `error`.
